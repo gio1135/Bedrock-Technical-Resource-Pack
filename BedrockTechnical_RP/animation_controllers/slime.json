@@ -1,0 +1,21 @@
+{
+  "format_version" : "1.10.0",
+  "animation_controllers" : {
+    "controller.animation.slime_control_armr" : {
+      "initial_state" : "default",
+      "states" : {
+        "default" : {
+          "transitions" : [
+            { "show" : "v.slime_show" }
+          ]
+        },
+        "show" : {
+          "animations": [ "slime_armr" ],
+          "transitions" : [
+            { "default" : "!v.slime_show" }
+          ]
+        }
+      }
+    }
+  }
+}

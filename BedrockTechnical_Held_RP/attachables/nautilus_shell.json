@@ -1,0 +1,73 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:nautilus_shell",
+      "min_engine_version": "1.21.0",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/items/nautilus",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.32k_held_item"
+      },
+      "animations": {
+        "first_person": "animation.32k_held.first_person",
+        "third_person": "animation.32k_held.third_person",
+        "chunk": "animation.32k_held.chunk",
+        "slime": "animation.32k_held.slime"
+      },
+      "particle_effects": {
+        "slime_1": "32k:held_slime_1",
+        "slime_2": "32k:held_slime_2",
+        "slime_3": "32k:held_slime_3",
+        "slime_4": "32k:held_slime_4",
+        "slime_5": "32k:held_slime_5",
+        "slime_6": "32k:held_slime_6",
+        "slime_7": "32k:held_slime_7",
+        "slime_8": "32k:held_slime_8",
+        "slime_9": "32k:held_slime_9",
+        "slime_10": "32k:held_slime_10",
+        "slime_11": "32k:held_slime_11",
+        "slime_12": "32k:held_slime_12",
+        "slime_13": "32k:held_slime_13",
+        "slime_14": "32k:held_slime_14",
+        "slime_15": "32k:held_slime_15",
+        "slime_16": "32k:held_slime_16",
+        "slime_17": "32k:held_slime_17",
+        "slime_18": "32k:held_slime_18",
+        "slime_19": "32k:held_slime_19",
+        "slime_20": "32k:held_slime_20",
+        "slime_21": "32k:held_slime_21",
+        "slime_22": "32k:held_slime_22",
+        "slime_23": "32k:held_slime_23",
+        "slime_24": "32k:held_slime_24",
+        "slime_25": "32k:held_slime_25",
+        "chunk": "32k:held_chunk"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "first_person": "c.is_first_person"
+          },
+          {
+            "third_person": "!c.is_first_person"
+          },
+          {
+            "chunk": "c.item_slot == 'off_hand' && !q.is_in_ui && c.owning_entity->q.is_local_player"
+          },
+          {
+            "slime": "c.item_slot == 'off_hand' && !q.is_in_ui && c.owning_entity->q.is_local_player"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.item_default"
+      ]
+    }
+  }
+}

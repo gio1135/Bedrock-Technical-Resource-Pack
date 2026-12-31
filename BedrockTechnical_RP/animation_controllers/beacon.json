@@ -1,0 +1,21 @@
+{
+  "format_version" : "1.10.0",
+  "animation_controllers" : {
+    "controller.animation.beacon_control_armr" : {
+      "initial_state" : "default",
+      "states" : {
+        "default" : {
+          "transitions" : [
+            { "show" : "v.beacon_show" }
+          ]
+        },
+        "show" : {
+          "animations": [ "beacon_armr" ],
+          "transitions" : [
+            { "default" : "!v.beacon_show" }
+          ]
+        }
+      }
+    }
+  }
+}

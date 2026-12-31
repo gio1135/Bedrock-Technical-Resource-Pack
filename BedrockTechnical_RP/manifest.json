@@ -1,0 +1,44 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Bedrock technical resource pack 32k",
+    "description": "Shows spawning, simulation, and mob ranges v1.0.0",
+    "uuid": "f9ab4766-dee7-4800-b155-c9cd6acae662",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f2810df4-928d-4e82-91c0-6a2952cac079",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "RavinMaddHatter",
+      "bud-aj29",
+      "camerin",
+      "Ayaan",
+      "DanielHodgins",
+      "Igor Brites",
+      "gio1135"
+    ],
+    "license": "MIT",
+    "url": "https://github.com/gio1135/Bedrock-Technical-Resource-Pack",
+    "product_type": "addon"
+  },
+  "dependencies": []
+}

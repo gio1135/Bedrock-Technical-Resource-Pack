@@ -1,0 +1,44 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Bedrock Technical held items 32k",
+    "description": "Shows chunk lines and slime chunks from a nautilus shell in your offhand v1.0.0",
+    "uuid": "f5916944-15aa-4a58-9ff3-731fab1fc9ae",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "958cbf80-f594-4553-bc30-1afd88b170a8",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "RavinMaddHatter",
+      "bud-aj29",
+      "camerin",
+      "Ayaan",
+      "DanielHodgins",
+      "Igor Brites",
+      "gio1135"
+    ],
+    "license": "MIT",
+    "url": "https://github.com/gio1135/Bedrock-Technical-Resource-Pack",
+    "product_type": "addon"
+  },
+  "dependencies": []
+}

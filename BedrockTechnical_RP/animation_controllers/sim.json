@@ -1,0 +1,21 @@
+{
+  "format_version" : "1.10.0",
+  "animation_controllers" : {
+    "controller.animation.sim_control_armr" : {
+      "initial_state" : "default",
+      "states" : {
+        "default" : {
+          "transitions" : [
+            { "show" : "v.sim_show" }
+          ]
+        },
+        "show" : {
+          "animations": [ "sim_armr" ],
+          "transitions" : [
+            { "default" : "!v.sim_show" }
+          ]
+        }
+      }
+    }
+  }
+}

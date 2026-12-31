@@ -1,0 +1,68 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Bedrock technical resource pack 32k",
+    "description": "Shows chunk lines and slime chunks to players and requires the resource pack v1.0.0",
+    "uuid": "78107493-cf76-4f22-b37d-88a8f4b399be",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "1f0d4e18-bc5b-405a-9e45-9777ce72ae4b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "813608bb-6df1-44df-9ddb-d849c2c03914",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "f9ab4766-dee7-4800-b155-c9cd6acae662",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "RavinMaddHatter",
+      "bud-aj29",
+      "camerin",
+      "Ayaan",
+      "DanielHodgins",
+      "Igor Brites",
+      "gio1135"
+    ],
+    "license": "MIT",
+    "url": "https://github.com/gio1135/Bedrock-Technical-Resource-Pack",
+    "product_type": "addon"
+  }
+}

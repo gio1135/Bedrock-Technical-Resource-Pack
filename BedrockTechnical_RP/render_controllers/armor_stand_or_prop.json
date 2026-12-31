@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.armor_stand_or_prop": {
+      "geometry": "v.prop ? Geometry.prop_stand : Geometry.default",
+      "part_visibility": [
+        { "*": "!v.prop || v.dxpbnl == 0" },
+        { "al6e3gmf5": false },
+        { "root": "v.dxpbnl == 0 && !(v.rczxgr == 5 || v.rczxgr == 7 || v.prop_legs)" },
+        { "*leg": "!v.prop || (v.dxpbnl == 0 && (v.rczxgr == 5 || v.rczxgr == 7 || v.prop_legs))" },
+        { "head": "!v.prop || v.dxpbnl != 2 || v.jvsiul" },
+        { "baseplate": "(!v.prop || v.dxpbnl == 0) && !query.is_in_ui" }
+      ],
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "v.prop ? Texture.prop_stand : Texture.default" ],
+      "overlay_color": {
+        "r": "this",
+        "g": "this",
+        "b": "this",
+        "a": "0.0"
+      }
+    }
+  }
+}

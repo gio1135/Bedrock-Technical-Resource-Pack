@@ -1,0 +1,63 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "32k:player_slime",
+      "basic_render_parameters": {
+        "material": "particles_blend",
+        "texture": "textures/slime/(13) -128,-128 to 128,128"
+      }
+    },
+    "components": {
+      "minecraft:emitter_rate_instant": {
+        "num_particles": 1
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 0
+      },
+      "minecraft:emitter_shape_point": {},
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": "variable.seconds"
+      },
+      "minecraft:particle_motion_parametric": {
+        "relative_position": [
+          0,
+          0,
+          0
+        ],
+        "direction": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "minecraft:particle_appearance_billboard": {
+        "size": [
+          8,
+          8
+        ],
+        "facing_camera_mode": "direction_z",
+        "uv": {
+          "texture_width": 256,
+          "texture_height": 256,
+          "uv": [
+            10,
+            0
+          ],
+          "uv_size": [
+            1,
+            1
+          ]
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "color": [
+          1,
+          1,
+          1,
+          "math.clamp(math.min(variable.particle_age, variable.particle_lifetime - variable.particle_age) / variable.fade, 0, 1)"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.prop_pose": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            { "prop_pose_0": "variable.armor_stand.pose_index == 0" },
+            { "prop_pose_1": "variable.armor_stand.pose_index == 1" },
+            { "prop_pose_2": "variable.armor_stand.pose_index == 2" },
+            { "prop_pose_3": "variable.armor_stand.pose_index == 3" },
+            { "prop_pose_4": "variable.armor_stand.pose_index == 4" },
+            { "prop_pose_5": "variable.armor_stand.pose_index == 5" },
+            { "prop_pose_6": "variable.armor_stand.pose_index == 6" },
+            { "prop_pose_7": "variable.armor_stand.pose_index == 7" },
+            { "prop_pose_8": "variable.armor_stand.pose_index == 8" },
+            { "prop_pose_9": "variable.armor_stand.pose_index == 9" },
+            { "prop_pose_10": "variable.armor_stand.pose_index == 10" },
+            { "prop_pose_11": "variable.armor_stand.pose_index == 11" },
+            { "prop_pose_12": "variable.armor_stand.pose_index == 12" }
+          ]
+        }
+      }
+    }
+  }
+}

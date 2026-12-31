@@ -1,0 +1,155 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.32k_held.chunk": {
+      "animation_length": 1.0,
+      "loop": true,
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 8; v.re_pos_y = 8;  v.re_pos_z = 0;  v.dir_x = 0; v.dir_y = 0; v.dir_z = 1; v.uv_z = 1;"
+          },
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 16; v.re_pos_y = 8;  v.re_pos_z = 8;  v.dir_x = -1; v.dir_y = 0; v.dir_z = 0; v.uv_z = 2;"
+          },
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 8; v.re_pos_y = 8;  v.re_pos_z = 16; v.dir_x = 0; v.dir_y = 0; v.dir_z = -1; v.uv_z = 3;"
+          },
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 0; v.re_pos_y = 8;  v.re_pos_z = 8;  v.dir_x = 1; v.dir_y = 0; v.dir_z = 0; v.uv_z = 4;"
+          },
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 8; v.re_pos_y = 16; v.re_pos_z = 8;  v.dir_x = 0; v.dir_y = 1; v.dir_z = 0; v.uv_z = 0;"
+          },
+          {
+            "effect": "chunk",
+            "pre_effect_script": "v.re_pos_x = 8; v.re_pos_y = 0;  v.re_pos_z = 8;  v.dir_x = 0; v.dir_y = -1; v.dir_z = 0; v.uv_z = 5;"
+          }
+        ]
+      }
+    },
+    "animation.32k_held.slime": {
+      "animation_length": 1.0,
+      "loop": true,
+      "particle_effects": {
+        "0.0": [
+          {
+            "effect": "slime_1"
+          },
+          {
+            "effect": "slime_2"
+          },
+          {
+            "effect": "slime_3"
+          },
+          {
+            "effect": "slime_4"
+          },
+          {
+            "effect": "slime_5"
+          },
+          {
+            "effect": "slime_6"
+          },
+          {
+            "effect": "slime_7"
+          },
+          {
+            "effect": "slime_8"
+          },
+          {
+            "effect": "slime_9"
+          },
+          {
+            "effect": "slime_10"
+          },
+          {
+            "effect": "slime_11"
+          },
+          {
+            "effect": "slime_12"
+          },
+          {
+            "effect": "slime_13"
+          },
+          {
+            "effect": "slime_14"
+          },
+          {
+            "effect": "slime_15"
+          },
+          {
+            "effect": "slime_16"
+          },
+          {
+            "effect": "slime_17"
+          },
+          {
+            "effect": "slime_18"
+          },
+          {
+            "effect": "slime_19"
+          },
+          {
+            "effect": "slime_20"
+          },
+          {
+            "effect": "slime_21"
+          },
+          {
+            "effect": "slime_22"
+          },
+          {
+            "effect": "slime_23"
+          },
+          {
+            "effect": "slime_24"
+          },
+          {
+            "effect": "slime_25"
+          }
+        ]
+      }
+    },
+    "animation.32k_held.first_person": {
+      "loop": true,
+      "bones": {
+        "held_item": {
+          "position": [
+            "c.item_slot == 'main_hand' ? -3.75 : -17.35",
+            "c.item_slot == 'main_hand' ? 22.65 : 29.5",
+            "c.item_slot == 'main_hand' ? 0 : 14.25"
+          ],
+          "rotation": [
+            "c.item_slot == 'main_hand' ? -58.8 : 123",
+            "c.item_slot == 'main_hand' ? -0.4 : 71",
+            "c.item_slot == 'main_hand' ? 200 : 210"
+          ]
+        }
+      }
+    },
+    "animation.32k_held.third_person": {
+      "loop": true,
+      "bones": {
+        "held_item": {
+          "position": [
+            "c.item_slot == 'main_hand' ? 2.4 : -2.4",
+            23.5,
+            -5.5
+          ],
+          "rotation": [
+            16.8,
+            "c.item_slot == 'main_hand' ? 8.26 : -8.26",
+            "c.item_slot == 'main_hand' ? 192.19 : 167.19"
+          ],
+          "scale": 0.55
+        }
+      }
+    }
+  }
+}

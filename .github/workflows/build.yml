@@ -1,0 +1,44 @@
+name: Build packs
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build .mcpack and .mcaddon
+        run: |
+          VERSION=$(jq -r '.header.version | join(".")' BedrockTechnical_BP/manifest.json)
+          cp LICENSE BedrockTechnical_BP/
+          cp LICENSE BedrockTechnical_RP/
+          mkdir mcpack
+          cp -r BedrockTechnical_RP/. mcpack/
+          cp -r BedrockTechnical_Held_RP/. mcpack/
+          jq --argjson v "$(jq '.header.version' BedrockTechnical_BP/manifest.json)" --arg d "$(jq -r '.header.description' BedrockTechnical_RP/manifest.json)" '.header.name = "Bedrock technical resource pack 32k" | .header.description = $d | .header.version = $v | .modules[].version = $v' BedrockTechnical_Held_RP/manifest.json > mcpack/manifest.json
+          (cd mcpack && zip -r "../Bedrock_technical_resource_pack_32k_v${VERSION}.mcpack" .)
+          zip -r "Bedrock_technical_resource_pack_32k_v${VERSION}.mcaddon" BedrockTechnical_BP BedrockTechnical_RP
+          echo "MCPACK_FILE=Bedrock_technical_resource_pack_32k_v${VERSION}.mcpack" >> $GITHUB_ENV
+          echo "MCADDON_FILE=Bedrock_technical_resource_pack_32k_v${VERSION}.mcaddon" >> $GITHUB_ENV
+          echo "VERSION=v${VERSION}" >> $GITHUB_ENV
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.VERSION }}
+          name: Release ${{ env.VERSION }}
+          body: |
+            - **`.mcpack`**: To be used in your global resources. Overwrites the nautilus shell and armor stand models from actions & stuff
+            - **`.mcaddon`**: Fully works with actions & stuff without needing to overwrite models but has to be added to the world and can't be used in your global resources
+          files: |
+            ${{ env.MCPACK_FILE }}
+            ${{ env.MCADDON_FILE }}
